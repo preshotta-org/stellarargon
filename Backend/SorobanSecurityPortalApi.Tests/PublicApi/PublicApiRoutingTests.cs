@@ -114,7 +114,7 @@ namespace SorobanSecurityPortalApi.Tests.PublicApi
         public void The_Data_Use_Note_Is_In_The_Mcp_Server_Instructions()
         {
             SorobanSecurityPortalApi.Mcp.PortalMcpTools.ServerInstructions.Should().Contain(PublicApiDocument.DataUseNote);
-            PublicApiDocument.DataUseNote.Should().Contain("maintained by Inferara").And.Contain("not a security assessment");
+            PublicApiDocument.DataUseNote.Should().Contain("maintained by the StellarArgon project team").And.Contain("not a security assessment");
         }
     }
 

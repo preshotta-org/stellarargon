@@ -1,10 +1,10 @@
 # Dev Tools
 
 This directory implements the **Dev Tools** feature of the Soroban Security Portal
-([issue #206](https://github.com/Inferara/soroban-security-portal/issues/206)).
+(source issue #206).
 
 Dev Tools adds a Monaco-editor based page to the portal that integrates the
-[`soroban-ret`](https://github.com/Inferara/soroban-ret) reverse-engineering tool:
+`soroban-ret` reverse-engineering tool:
 
 - shows the current `soroban-ret` version with a dropdown for **version selection**
   — the choice is honored end-to-end (the builtin in-process library, or any
@@ -17,7 +17,7 @@ Dev Tools adds a Monaco-editor based page to the portal that integrates the
 - shows a **contract summary** with click-to-jump functions/types, the **WASM
   section** layout, validation warnings, and copy/download;
 - mirrors the functionality of the
-  [`soroban-decompiler` web frontend](https://github.com/Inferara/soroban-decompiler/tree/main/crates/stellar-decompiler-web/frontend).
+  `soroban-decompiler` web frontend.
 
 ## Screenshots
 
@@ -101,7 +101,7 @@ A *disassembly result* contains: `source` (decompiled Rust), `wat`, `wasm_hex`
 ### MCP tools (decompiler for AI agents)
 
 The portal API exposes the read-only decompile endpoints to AI agents through its MCP server
-(`/api/mcp`, see [issue #259](https://github.com/Inferara/soroban-security-portal/issues/259)), so
+(`/api/mcp`, see source issue #259), so
 people can use soroban-ret without finding this page first. The API calls this service over the
 in-cluster URL set in its `DEVTOOLSURL` setting (Helm: `{env}-soroban-ret-web-ip:8787`; local compose:
 `http://soroban-ret-web:8787`). Leave it empty to turn the tools off.
