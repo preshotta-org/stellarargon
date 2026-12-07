@@ -106,9 +106,9 @@ export const Developers: FC = () => {
         </TableContainer>
         <Typography sx={{ mt: 2 }}>
           The decompiler tools run{' '}
-          <Link href="https://github.com/Inferara/soroban-ret" target="_blank" rel="noopener">
+          
             soroban-ret
-          </Link>
+          
           , the same engine as the <Link component={RouterLink} to={`${environment.basePath}/dev-tools`}>Dev Tools</Link> page. They return
           an approximation of the original Rust (function signatures, types and recovered bodies), which is useful for understanding
           or reviewing a contract you do not have the source for. Large contracts can take up to a minute.
