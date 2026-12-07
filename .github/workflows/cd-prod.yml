@@ -60,7 +60,7 @@ jobs:
           echo "Deploying Soroban Security Portal (build $buildNumber)..."
 
           helm upgrade sorobansecurityportal \
-            oci://registry-1.docker.io/georgii4inferara/sorobansecurityportal \
+            oci://registry-1.docker.io/preshotta/sorobansecurityportal \
             --devel \
             --namespace sorobansecurityportal-ns \
             --create-namespace \
