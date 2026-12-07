@@ -62,9 +62,7 @@ export const About: FC = () => {
         , both of which outline the improvements and community value we&apos;ve delivered.
       </TextBlock>
       <TextBlock>
-        For more information on what has changed and how you can get involved, read our{' '}
-        <ExternalLink url="https://medium.com/@inferara/stellar-security-portal-update-whats-new-in-june-2026-f4b4f19fd953" text="June 2026 update on Medium" />{' '}
-        or follow frequent updates in our{' '}
+        For more information on what has changed and how you can get involved, follow frequent updates in our{' '}
         <ExternalLink url="https://discord.com/channels/897514728459468821/1394263673278697483" text="Discord projects channel" />.
       </TextBlock>
 
@@ -91,13 +89,8 @@ export const About: FC = () => {
             {' '}— the best place for frequent updates and community discussion.
           </Box>
           <Box>
-            📝 <strong>Medium:</strong>{' '}
-            <ExternalLink url="https://medium.com/@inferara/stellar-security-portal-update-whats-new-in-june-2026-f4b4f19fd953" text="What's New in June 2026" />
-            {' '}— a full breakdown of our latest features and improvements.
-          </Box>
-          <Box>
             🐙 <strong>GitHub:</strong>{' '}
-            <ExternalLink url="https://github.com/Inferara/soroban-security-portal" text="Inferara/soroban-security-portal" />
+            <ExternalLink url="https://github.com/preshotta/stellarargon" text="preshotta/stellarargon" />
             {' '}— open-source and open to contributions.
           </Box>
         </Stack>
@@ -159,9 +152,9 @@ export const About: FC = () => {
         The portal is only as good as the community behind it. Here&apos;s how you can help:
         <ul>
           <li>Leave a star review on a protocol or auditor you&apos;ve worked with — your experience helps others make informed decisions;</li>
-          <li>Know of a missing audit report? If you hold the <strong>Navigator role</strong> in the <ExternalLink url="https://discord.gg/stellardev" text="official Stellar Discord" />, you can submit it directly — see our <ExternalLink url="https://medium.com/@inferara/how-the-soroban-security-portal-is-evolving-5a37cb674217" text="Medium article" /> for details. Otherwise, let us know in our <ExternalLink url="https://discord.com/channels/897514728459468821/1394263673278697483" text="Discord projects channel" />;</li>
+          <li>Know of a missing audit report? If you hold the <strong>Navigator role</strong> in the <ExternalLink url="https://discord.gg/stellardev" text="official Stellar Discord" />, you can submit it directly. Otherwise, let us know in our <ExternalLink url="https://discord.com/channels/897514728459468821/1394263673278697483" text="Discord projects channel" />;</li>
           <li>Are you an audited protocol? Share your experience or comment on your report to update the community on what changed post-audit;</li>
-          <li>Want to contribute code or data? Check out the{' '}<ExternalLink url="https://github.com/Inferara/soroban-security-portal" text="open-source repository on GitHub" />.</li>
+          <li>Want to contribute code or data? Check out the{' '}<ExternalLink url="https://github.com/preshotta/stellarargon" text="open-source repository on GitHub" />.</li>
         </ul>
       </TextBlock>
 
