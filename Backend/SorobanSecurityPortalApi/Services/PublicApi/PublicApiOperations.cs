@@ -12,7 +12,7 @@ namespace SorobanSecurityPortalApi.Services.PublicApi
         // Who maintains the data and how to credit it. Shown in the OpenAPI description, the MCP
         // server instructions and on the /developers page (keep the three in step).
         public const string DataUseNote =
-            "The Stellar Security Portal is maintained by Inferara. Findings and reports come from the named audit "
+            "The Stellar Security Portal is maintained by the StellarArgon project team. Findings and reports come from the named audit "
             + "firms' published reports. When you quote them, cite the portal link and the auditor. The data is "
             + "provided as is and is not a security assessment of any code.";
     }
