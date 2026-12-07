@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-17
 **Status:** Approved
-**Related:** `DevTools/` (issue #206, PR #207), [Inferara/soroban-ret](https://github.com/Inferara/soroban-ret)
+**Related:** `DevTools/` (issue #206, PR #207), soroban-ret
 
 ## Problem
 
@@ -18,7 +18,7 @@ Upstream facts (verified 2026-07-17):
 - `soroban-ret` on crates.io is **library-only** (no binaries).
 - `soroban-ret-cli` on crates.io publishes a `soroban-ret` binary for every
   version (0.0.1–0.0.3), so `cargo install soroban-ret-cli --version X` works.
-- GitHub releases of `Inferara/soroban-ret` carry **no** prebuilt assets, and we
+- GitHub releases of `soroban-ret` carry **no** prebuilt assets, and we
   have read-only access to that repo (no way to add a release workflow there).
 - The production node is a single 1-CPU machine — compiling engines in-cluster
   is not acceptable (a `cargo build` would starve the live portal).
