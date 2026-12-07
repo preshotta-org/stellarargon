@@ -45,10 +45,7 @@ import { useToolbarAvatar } from '../../../../hooks/useToolbarAvatar';
 import { getUserInitials } from '../../../../utils/user-utils';
 import Brightness4Icon from '@mui/icons-material/Brightness4';
 import Brightness7Icon from '@mui/icons-material/Brightness7';
-import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
 import GitHubIcon from '@mui/icons-material/GitHub';
-import TelegramIcon from '@mui/icons-material/Telegram';
-import TwitterIcon from '@mui/icons-material/X';
 import ChatIcon from '@mui/icons-material/Chat';
 import { useMainWindow } from './hooks';
 import { useBookmarks } from '../../../../contexts/BookmarkContext';
@@ -520,30 +517,6 @@ export const MainWindow: FC = () => {
                 &nbsp;
               </Typography>
               <Stack direction="row" spacing={2}>
-                <Tooltip title="Contact us via email" arrow>
-                  <IconButton
-                    sx={{ color: 'secondary.main' }}
-                    aria-label="email"
-                    component="a"
-                    href="mailto:info@inferara.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <MailOutlinedIcon />
-                  </IconButton>
-                </Tooltip>
-                <Tooltip title="Follow us on X (Twitter)" arrow>
-                  <IconButton
-                    sx={{ color: 'secondary.main' }}
-                    aria-label="x-twitter"
-                    component="a"
-                    href="https://www.x.com/Inferara_kk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <TwitterIcon />
-                  </IconButton>
-                </Tooltip>
                 <Tooltip title="Join our Discord community" arrow>
                   <IconButton
                     sx={{ color: 'secondary.main' }}
@@ -556,28 +529,16 @@ export const MainWindow: FC = () => {
                     <ChatIcon />
                   </IconButton>
                 </Tooltip>
-                <Tooltip title="Check out our GitHub" arrow>
+                <Tooltip title="Open StellarArgon on GitHub" arrow>
                   <IconButton
                     sx={{ color: 'secondary.main' }}
                     aria-label="github"
                     component="a"
-                    href="https://www.github.com/inferara/soroban-security-portal"
+                    href="https://www.github.com/preshotta/stellarargon"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <GitHubIcon />
-                  </IconButton>
-                </Tooltip>
-                <Tooltip title="Join our Telegram channel" arrow>
-                  <IconButton
-                    sx={{ color: 'secondary.main' }}
-                    aria-label="telegram"
-                    component="a"
-                    href="https://t.me/inferara"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <TelegramIcon />
                   </IconButton>
                 </Tooltip>
               </Stack>
@@ -588,12 +549,12 @@ export const MainWindow: FC = () => {
             Made by{' '}
             <Typography
               component="a"
-              href="https://inferara.com"
+              href="https://github.com/preshotta/stellarargon"
               target="_blank"
               rel="noopener noreferrer"
               sx={{ color: 'inherit', textDecoration: 'underline', display: 'inline' }}
             >
-              Inferara
+              StellarArgon
             </Typography>
           </Typography>
         </Box>
