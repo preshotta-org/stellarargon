@@ -1,7 +1,9 @@
 ![logo](./SFC36/readme-gif.gif)
 
-[![CI](https://github.com/Inferara/soroban-security-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Inferara/soroban-security-portal/actions/workflows/ci.yml)
-[![Deploy Soroban Security Portal](https://github.com/Inferara/soroban-security-portal/actions/workflows/cd-prod.yml/badge.svg)](https://github.com/Inferara/soroban-security-portal/actions/workflows/cd-prod.yml)
+# StellarArgon — Stellar Security Portal
+
+[![CI](https://github.com/preshotta/stellarargon/actions/workflows/ci.yml/badge.svg)](https://github.com/preshotta/stellarargon/actions/workflows/ci.yml)
+[![Deploy Soroban Security Portal](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml/badge.svg)](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml)
 
 ## 🌃 Dock
 
@@ -17,11 +19,7 @@ https://sorobansecurity.com
 
 ## 📦 Container Images
 
-|Image|Stats|
-|--|--|
-|Helm| [![Docker Pulls](https://img.shields.io/docker/pulls/georgii4inferara/sorobansecurityportal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/sorobansecurityportal) [![Docker Stars](https://img.shields.io/docker/stars/georgii4inferara/sorobansecurityportal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/sorobansecurityportal) [![Docker Image Size](https://img.shields.io/docker/image-size/georgii4inferara/sorobansecurityportal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/sorobansecurityportal) |
-|API| [![Docker Pulls](https://img.shields.io/docker/pulls/georgii4inferara/soroban-security-portal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal) [![Docker Stars](https://img.shields.io/docker/stars/georgii4inferara/soroban-security-portal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal) [![Docker Image Size](https://img.shields.io/docker/image-size/georgii4inferara/soroban-security-portal.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal) |
-|UI| [![Docker Pulls](https://img.shields.io/docker/pulls/georgii4inferara/soroban-security-portal-ui.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal-ui) [![Docker Stars](https://img.shields.io/docker/stars/georgii4inferara/soroban-security-portal-ui.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal-ui) [![Docker Image Size](https://img.shields.io/docker/image-size/georgii4inferara/soroban-security-portal-ui.svg?style=for-the-badge&logo=docker)](https://hub.docker.com/r/georgii4inferara/soroban-security-portal-ui) |
+Container images are configured for the preshotta Docker Hub namespace; the source images were not migrated with this repository.
 
 ## 🌠 Appreciation
 
