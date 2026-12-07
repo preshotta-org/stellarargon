@@ -485,9 +485,9 @@ export const DevTools: FC = () => {
           </Typography>
           <Typography variant="body1" color="text.secondary" sx={{ mt: 0.5 }}>
             Compile Rust to WebAssembly, disassemble Soroban contracts, and inspect on-chain bytecode with{' '}
-            <MuiLink href="https://github.com/Inferara/soroban-ret" target="_blank" rel="noopener noreferrer">
+            
               soroban-ret
-            </MuiLink>
+            
             .
           </Typography>
         </Box>
