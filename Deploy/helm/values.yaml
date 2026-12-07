@@ -6,7 +6,7 @@ global:
     logLevel: Information
   containerRegistry:
     dockerConfig: ""
-    name: docker.io/georgii4inferara
+    name: docker.io/preshotta
     imagePullPolicy: Always
   environment:
     namespace: sorobansecurityportal-ns
