@@ -45,8 +45,8 @@ jobs:
           file: Backend/Dockerfile
           push: true
           tags: |
-            georgii4inferara/soroban-security-portal:1.0.${{ github.run_number }}
-            georgii4inferara/soroban-security-portal:${{ inputs.tag || 'latest' }}
+            preshotta/soroban-security-portal:1.0.${{ github.run_number }}
+            preshotta/soroban-security-portal:${{ inputs.tag || 'latest' }}
 
       - name: Build and push UI image
         uses: docker/build-push-action@v3
@@ -55,8 +55,8 @@ jobs:
           file: UI/Dockerfile
           push: true
           tags: |
-            georgii4inferara/soroban-security-portal-ui:1.0.${{ github.run_number }}
-            georgii4inferara/soroban-security-portal-ui:${{ inputs.tag || 'latest' }}
+            preshotta/soroban-security-portal-ui:1.0.${{ github.run_number }}
+            preshotta/soroban-security-portal-ui:${{ inputs.tag || 'latest' }}
 
       - name: Build and push Agent Ingestion Worker image
         uses: docker/build-push-action@v3
@@ -65,8 +65,8 @@ jobs:
           file: Backend/AgentIngestionWorker/Dockerfile
           push: true
           tags: |
-            georgii4inferara/agent-ingestion-worker:1.0.${{ github.run_number }}
-            georgii4inferara/agent-ingestion-worker:${{ inputs.tag || 'latest' }}
+            preshotta/agent-ingestion-worker:1.0.${{ github.run_number }}
+            preshotta/agent-ingestion-worker:${{ inputs.tag || 'latest' }}
 
       - name: Setup Helm
         uses: azure/setup-helm@v4
@@ -86,4 +86,4 @@ jobs:
 
           # Package and push
           helm package Deploy/helm/ --app-version "$APP_VERSION" --version "$BUILD_VERSION"
-          helm push sorobansecurityportal-"$BUILD_VERSION".tgz oci://registry-1.docker.io/georgii4inferara
+          helm push sorobansecurityportal-"$BUILD_VERSION".tgz oci://registry-1.docker.io/preshotta
