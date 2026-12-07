@@ -1,10 +1,10 @@
 # Dev Tools
 
 This directory implements the **Dev Tools** feature of the Soroban Security Portal
-([issue #206](https://github.com/Inferara/soroban-security-portal/issues/206)).
+(source issue #206).
 
 Dev Tools adds a Monaco-editor based page to the portal that integrates the
-[`soroban-ret`](https://github.com/Inferara/soroban-ret) reverse-engineering tool:
+`soroban-ret` reverse-engineering tool:
 
 - shows the current `soroban-ret` version with a dropdown for **version selection**
   — the choice is honored end-to-end (the builtin in-process library, or any
@@ -17,7 +17,7 @@ Dev Tools adds a Monaco-editor based page to the portal that integrates the
 - shows a **contract summary** with click-to-jump functions/types, the **WASM
   section** layout, validation warnings, and copy/download;
 - mirrors the functionality of the
-  [`soroban-decompiler` web frontend](https://github.com/Inferara/soroban-decompiler/tree/main/crates/stellar-decompiler-web/frontend).
+  `soroban-decompiler` web frontend.
 
 ## Screenshots
 

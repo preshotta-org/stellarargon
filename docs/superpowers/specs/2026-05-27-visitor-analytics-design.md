@@ -1,6 +1,6 @@
 # Visitor Analytics — Design Spec
 
-**Issue:** [#171](https://github.com/Inferara/soroban-security-portal/issues/171)
+**Issue:** source issue #171
 **Date:** 2026-05-27
 **Branch:** `feature/visitor-analytics` (based on `origin/main` @ #170)
 
