@@ -13,7 +13,7 @@ By providing a unified knowledge base of common vulnerabilities and best practic
 
 ## Products & Services: 
 
-Soroban vulnerability information is fragmented across multiple channels. There is no unified, searchable, community-driven platform aggregating all Soroban vulnerability reports. Our team at Inferara will create a Soroban knowledge base with a web based user interface.
+Soroban vulnerability information is fragmented across multiple channels. There is no unified, searchable, community-driven platform aggregating all Soroban vulnerability reports. The project team will create a Soroban knowledge base with a web based user interface.
 
 Here is an example of how information might be organized. 
 
@@ -78,7 +78,7 @@ Here are some interested individuals on our post in the #ideas-rfp section of th
 
 Our team has a strong foundation of experience and knowledge even outside the scope of this particular project. 
 
-We will divert our attention from our current research of the [inference programming language]([url](https://github.com/Inferara/inference-language-spec)) to focus on this security knowledge base. 
+We will divert our attention from our current research of the [inference programming language](url) to focus on this security knowledge base. 
 Since verification driven programming is extremely niche and complex topic, we believe it's best to showcase our capabilities in a way that is easier understood first. That is why we are focusing first on tools & information that can be readily used by Stellar developers. That tool being this Security Catalogue.
 
 Further user information is available upon request. 
