@@ -1,44 +1,34 @@
-![logo](./SFC36/readme-new.gif)
+![StellarArgon security portal](./SFC36/readme-new.gif)
 
 # StellarArgon — Stellar Security Portal
 
 [![CI](https://github.com/preshotta/stellarargon/actions/workflows/ci.yml/badge.svg)](https://github.com/preshotta/stellarargon/actions/workflows/ci.yml)
-[![Deploy Stellar Security Portal](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml/badge.svg)](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml)
-[![Stellar Public Good](https://img.shields.io/badge/Stellar%20Public%20Good-Approved-1f8ced?style=for-the-badge)]([https://www.stellar.org](https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/pull/59))
+[![Deployment workflow](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml/badge.svg)](https://github.com/preshotta/stellarargon/actions/workflows/cd-prod.yml)
 
-## 🌃 Dock
+StellarArgon is a community security reference for developers building on [Stellar](https://stellar.org/) and Soroban. It brings vulnerability reports, audit findings, and ecosystem context together so teams can discover relevant risks, learn from prior work, and make better-informed security decisions.
 
-https://stellarsecurityportal.com
+## How it helps Stellar builders
 
-## 🚀 Features
+- **Developers** can search and review known Soroban vulnerabilities while designing or maintaining contracts.
+- **Auditors and researchers** can compare public findings and connect issues with the protocols and reports they affect.
+- **The wider community** can contribute knowledge that makes security information easier to find and reuse.
 
-1. The largest database of known Stellar Soroban smart contracts security vulnerabilities ever found
-2. Vulenrabilities and security audit reports are organized and easy to access through filtered views
-3. Consolidated and observable information about companies, protocols, auditors, audit reports, and vulnerabilities
+## What the portal includes
 
-🗄️ Portal on [Tansu](https://app.tansu.dev/project/?name=securityportal)
+- A catalog of publicly reported Stellar and Soroban security issues.
+- Audit reports and related protocol, organization, and auditor information.
+- Filters and developer tools for exploring security data.
 
-## 📦 Container Images
+The portal is a reference aid, not a substitute for an independent security review. Records may be incomplete or change as new information becomes available; consult original reports when making security decisions.
 
-|Image|Stats|
-|--|--|
+## Ecosystem support
 
-Container images are configured for the `preshotta` Docker Hub namespace; the source images were not migrated with this repository.
+The project has received support from the [Stellar Community Fund](https://communityfund.stellar.org/) and the [Stellar Public Good Program](https://stellar.gitbook.io/scf-handbook/supporting-programs/public-goods-award/official-rules).
 
-## 🌠 Appreciation
+## Contributing
 
-This project was funded by the [Stellar Community Fund](https://communityfund.stellar.org/) and [Stellar Public Good Program](https://stellar.gitbook.io/scf-handbook/supporting-programs/public-goods-award/official-rules). 
+Contributions from Stellar developers, auditors, and researchers are welcome. Please open an issue to discuss substantial changes, or submit a pull request with supporting sources for security findings.
 
-The Stellar Security Portal' purpose is to provide a cohesive knowledge base for both current and new developers on [Stellar](https://stellar.org/). Here we will provide them with tools and information to start building with ease. 
+## License
 
-By providing a unified knowledge base of common vulnerabilities and audit reports, developers can focus on building using Soroban safely.
-
-<img width="959" height="328" alt="image" src="https://github.com/user-attachments/assets/fef74946-be00-4321-aa50-6a8b248e4db6" />
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-## 📄 License
-
-This project is licensed under # Apache License 2.0. See [LICENSE](./LICENSE) for details.
+Licensed under the [Apache License 2.0](./LICENSE).
