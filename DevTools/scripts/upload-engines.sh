@@ -70,7 +70,7 @@ if [ -z "$pod" ]; then
 fi
 echo "Target pod: $NAMESPACE/$pod"
 
-versions="$(curl -fsSL -A "soroban-security-portal/upload-engines (https://github.com/Inferara/soroban-security-portal)" https://crates.io/api/v1/crates/soroban-ret-cli \
+versions="$(curl -fsSL -A "soroban-security-portal/upload-engines (https://github.com/preshotta/stellarargon)" https://crates.io/api/v1/crates/soroban-ret-cli \
   | jq -r '.versions[] | select(.yanked | not) | .num')"
 echo "crates.io soroban-ret-cli versions:" $versions
 existing="$(kubectl -n "$NAMESPACE" exec "$pod" -- sh -c "ls $ENGINES_DIR 2>/dev/null || true")"
